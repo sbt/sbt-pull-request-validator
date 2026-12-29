@@ -36,7 +36,7 @@ ThisBuild / developers := List(
 )
 
 // https://mvnrepository.com/artifact/org.kohsuke/github-api
-libraryDependencies += "org.kohsuke" % "github-api" % "1.330"
+libraryDependencies += "org.kohsuke" % "github-api" % "1.331"
 
 scriptedLaunchOpts ++= Seq(
   "-Dplugin.version=" + version.value
